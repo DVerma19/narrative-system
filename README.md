@@ -10,7 +10,7 @@ This repository contains the schema and architecture foundation, not a complete 
 - A [JSON Schema](docs/specs/state_schema.json) specification for the story state document: character and location state, event ledger, open promises, memory pack and chapter history.
 - A [DBML relational model](project.dbml) for the corresponding persistence design.
 - A Python utility that inspects Pydantic models and generates a Mermaid class diagram.
-- Basic smoke tests for schema validation, model discovery and diagram generation.
+- Five smoke tests for schema validation, model discovery and diagram generation, run automatically on pushes and pull requests via [GitHub Actions](https://github.com/DVerma19/narrative-system/actions).
 
 ## Design
 
